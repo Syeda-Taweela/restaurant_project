@@ -20,4 +20,4 @@ screenshots
 <img width="1908" height="547" alt="Screenshot 2025-08-07 203240" src="https://github.com/user-attachments/assets/127c1b5a-2707-44e0-9a96-ce90ae52c16d" />
 <img width="1919" height="754" alt="Screenshot 2025-08-07 203209" src="https://github.com/user-attachments/assets/4ee8643c-294f-486b-8c48-6b80238a9a1a" />
 <img width="1918" height="920" alt="Screenshot 2025-08-07 202306" src="https://github.com/user-attachments/assets/a55148d2-e250-42f1-925a-5a8eadb01fbf" />
-![Uploading Screenshot 2025-08-07 202329.png…]()
+<img width="1919" height="793" alt="Screenshot 2025-08-07 202329" src="https://github.com/user-attachments/assets/4d5f04f5-898e-42b0-9fc4-db9880b45943" />
